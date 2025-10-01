@@ -1,0 +1,2 @@
+# Universal_smart_text_summarizer_backend
+AI project
